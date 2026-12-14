@@ -1,0 +1,40 @@
+{
+    "release-type": "simple",
+    "packages": {
+        ".": {}
+    },
+    "changelog-sections": [
+        {
+            "type": "feat",
+            "section": "✨ Features"
+        },
+        {
+            "type": "fix",
+            "section": "🐛 Bug Fixes"
+        },
+        {
+            "type": "refactor",
+            "section": "🔧 Refactoring"
+        },
+        {
+            "type": "docs",
+            "section": "📚 Documentation"
+        },
+        {
+            "type": "test",
+            "section": "🧪 Tests"
+        },
+        {
+            "type": "chore",
+            "section": "🧹 Chores & Maintenance"
+        },
+        {
+            "type": "ci",
+            "section": "🔄 CI/CD"
+        },
+        {
+            "type": "revert",
+            "section": "⏪ Reverts"
+        }
+    ]
+}
